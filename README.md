@@ -1,5 +1,1 @@
-<h1 align="center">GTSCodes</h1>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1800&color=58A6FF&center=true&vCenter=true&width=450&lines=Cofounder+of+BibliaTech.;Electrical+&+Electronic+Engineering.;Exploring+intelligent+systems." alt="BibliaTech, engineering and intelligent systems" />
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&size=27&duration=4000&pause=2000&color=B39DDB&center=true&vCenter=true&width=600&height=60&lines=The+five+boxing+wizards+jump+quickly)](https://git.io/typing-svg)
