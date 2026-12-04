@@ -5,6 +5,13 @@
 </p>
 
 Hi! My name is Kieron, and I am an Electrical & Electronic Engineering student and CoFounder of BibliaTech.
+
+I'm interested in software engineering, machine learning and intelligent systems.
+<h5> Let's connect!:</h5> 
+<a href="https://www.linkedin.com/in/kieronandrews/">
+    <img src="https://img.shields.io/badge/LinkedIn-53347D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
 <hr>
 
 
@@ -32,6 +39,33 @@ Try it out: https://bibliatech.onrender.com/
   A multi-monitor Windows wallpaper manager with automated scheduling, independent display configurations and background services.
 
 
-<h2>Preferred Languages</h2>
+## Languages & Tools
 
-Programming Languages: Python, HTML, C, C++, CSS, JavaScript, Arduino & MATLAB 
+**Programming:** Python · C · C++ · JavaScript · TypeScript · React · React Native
+
+**Web:** HTML · CSS
+
+**Engineering:** MATLAB · Arduino
+
+**Currently Exploring:** PyTorch · Machine Learning
+
+<hr>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-53347D?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-53347D?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-53347D?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-53347D?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-53347D?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/MATLAB-53347D?style=flat-square&logo=matlab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-53347D?style=flat-square&logo=arduino&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-53347D?style=flat-square&logo=pytorch&logoColor=white" />
+</p>
+
+
+
+
+
+
+
+
