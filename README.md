@@ -6,11 +6,9 @@
 
 Hi! My name is Kieron, and I am an Electrical & Electronic Engineering student and CoFounder of BibliaTech.
 
-I'm interested in software engineering, machine learning and intelligent systems.
-<h5> Let's connect!:</h5> 
-<a href="https://www.linkedin.com/in/kieronandrews/">
-    <img src="https://img.shields.io/badge/LinkedIn-53347D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+I'm interested in software engineering, machine learning and intelligent systems.       
+
+
 
 <hr>
 
@@ -48,6 +46,10 @@ Try it out: https://bibliatech.onrender.com/
 **Engineering:** MATLAB · Arduino
 
 **Currently Exploring:** PyTorch · Machine Learning
+
+**Let's Connect:** <a href="https://www.linkedin.com/in/kieronandrews/">
+    <img src="https://img.shields.io/badge/LinkedIn-53347D?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 
 <hr>
 
