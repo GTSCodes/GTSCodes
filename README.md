@@ -16,7 +16,7 @@ I'm interested in software engineering, machine learning and intelligent systems
 ## Flagship Project
 
 <h3>
-  <a href="https://github.com/GTSCodes/BibliaTech">
+  <a href="https://github.com/BibliaTech/BibliaTech">
     <img src="https://github.com/user-attachments/assets/90511a3a-cc65-4249-9c7e-100c573a22f0" width="46" height="46 align="middle" alt="favicon-96x96" />
     BibliaTech
   </a>
