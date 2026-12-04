@@ -37,8 +37,7 @@ Try it out: https://bibliatech.onrender.com/
   A multi-monitor Windows wallpaper manager with automated scheduling, independent display configurations and background services.
 
 <a href="https://github.com/GTSCodes/Wallpaper-Orchestrator/releases/latest">
-  <img src="https://img.shields.io/badge/Download_for_Windows
--53347D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" />
+  <img src="https://img.shields.io/badge/Download_for_Windows-53347D?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows" />
 </a>
 
 ## Languages & Tools
