@@ -23,7 +23,7 @@ Try it out: https://bibliatech.onrender.com/
 
 ---
 
-## Selected Projects
+## Other Cool Projects
 
 - **[Sanctorum](https://github.com/GTSCodes/Sanctorum)**  
   Personal software project developed in TypeScript.
