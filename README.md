@@ -1,1 +1,1 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&size=27&duration=4000&pause=2000&color=B39DDB&center=true&vCenter=true&width=600&height=60&lines=The+five+boxing+wizards+jump+quickly)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Playfair+Display&size=27&duration=4000&pause=2000&color=B39DDB&center=true&vCenter=true&width=600&height=60&lines=Cofounder+of+BibliaTech;Electrical+%26+Electronic+Engineering&groups=1%2C1)](https://git.io/typing-svg)
